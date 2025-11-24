@@ -1,0 +1,1 @@
+export const GOOGLE_MAPS_API_KEY = "AIzaSyB1q9yttHGNmTxflNBLhFP92kRUJApLMSU";
